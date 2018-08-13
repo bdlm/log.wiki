@@ -3,4 +3,4 @@
 
 #### Formatting
 [[Standard Formatting|Formatting-examples]]
-[[Standard Formatting|Trace-examples]]
+[[Backtrace Verbosity|Trace-examples]]
