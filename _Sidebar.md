@@ -2,9 +2,9 @@
 [[Sample script|Example-script]]
 
 ### Examples
-* [[Simple usage|Simple-usage]]
-* [[Customization|Customization]]
-* [[Environments|Environments]]
+[[Simple usage|Simple-usage]]<br>
+[[Customization|Customization]]<br>
+[[Environments|Environments]]
 
 ### Usage
 [[Standard fields|Standard-fields]]<br>
