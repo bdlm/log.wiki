@@ -1,6 +1,6 @@
 ### Examples
-[[Example script|Example-script]]
+* [[Example script|Example-script]]
 
 #### Formatting
-[[Standard Formatting|Formatting-examples]]
-[[Backtrace Verbosity|Trace-examples]]
+* [[Standard Formatting|Formatting-examples]]
+* [[Backtrace Verbosity|Trace-examples]]
