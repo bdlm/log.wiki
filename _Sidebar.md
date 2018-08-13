@@ -3,7 +3,7 @@
 * [[Simple usage|Simple-usage]]
 * [[Customization|Customization]]
 
-#### Formatters
+### Formatters
 * [[Standard Formatting|Formatting-examples]]
 * [[Backtrace Verbosity|Trace-examples]]
 * [[Properties|Standard-formatter-properties]]
