@@ -22,7 +22,7 @@ requestLogger := log.WithFields(log.Fields{
 	"user_ip": user_ip
 })
 
-# will log request_id and user_ip
+// will log request_id and user_ip
 requestLogger.Info("something happened on that request")
 requestLogger.Warn("something not great happened")
 ```
