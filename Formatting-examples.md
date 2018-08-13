@@ -20,7 +20,7 @@ This can be disabled with by setting the `DisableTTY` property to true:
 
 ```go
 log.SetFormatter(&log.TextFormatter{
-	DisableTTY: true,
+    DisableTTY: true,
 })
 ```
 
@@ -28,7 +28,7 @@ There is also a `ForceTTY` flag that can be used to force `tty` output. This is 
 
 ```go
 log.SetFormatter(&log.TextFormatter{
-	ForceTTY: true,
+    ForceTTY: true,
 })
 ```
 
@@ -55,7 +55,7 @@ This can be disabled with by setting the `DisableTTY` property to true:
 
 ```go
 log.SetFormatter(&log.JSONFormatter{
-	DisableTTY: true,
+    DisableTTY: true,
 })
 ```
 
@@ -63,6 +63,6 @@ There is also a `ForceTTY` flag that can be used to force `tty` output. This is 
 
 ```go
 log.SetFormatter(&log.JSONFormatter{
-	ForceTTY: true,
+    ForceTTY: true,
 })
 ```
