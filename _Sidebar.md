@@ -1,5 +1,5 @@
 [[Home|Home]]<br />
-[[Example script|Example-script]]
+[[Sample script|Example-script]]
 
 ### Usage
 * [[Simple usage|Simple-usage]]
