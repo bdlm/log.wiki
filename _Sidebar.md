@@ -17,6 +17,6 @@
 
 ### Formatters
 * [[Standard Formatting|Formatting-examples]]
-  [[Customization|Standard-formatter-properties]]
+  - [[Customization|Standard-formatter-properties]]
 * [[Backtrace Verbosity|Trace-examples]]
 * [[Custom formatters|Formatters]]
