@@ -15,8 +15,8 @@ By default, Logger is protected by a mutex for concurrent writes. The mutex is h
 
 Situations where locking is not necessary include:
 * You have no hooks registered, or hooks calling is already thread-safe.
-* Writing to logger.Out is already thread-safe, for example:
-  1. logger.Out is protected by locks.
-  1. logger.Out is a os.File handler opened with `O_APPEND` flag, and every write is smaller than `4k`. This allow multi-thread/multi-process writing.
+* Writing to `logger.Out` is already thread-safe, for example:
+  1. `logger.Out` is protected by locks.
+  1. `logger.Out` is a os.File handler opened with `O_APPEND` flag, and every write is smaller than `4k`. This allows multi-thread/multi-process writing.
 
      Refer to http://www.notthewizard.com/2014/06/17/are-files-appends-really-atomic/ for details.
