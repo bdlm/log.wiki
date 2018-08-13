@@ -12,7 +12,7 @@
 [[Logging levels|Logging-levels]]<br>
 [[Testing|Testing]]
 
-#### Advanced usage
+#### Advanced
 [[Secrets|Secrets]]<br>
 [[Hooks|Hooks]]<br>
 [[Multiple outputs|Multiple-outputs]]<br>
