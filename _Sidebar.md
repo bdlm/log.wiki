@@ -2,4 +2,5 @@
 [[Example script|Example-script]]
 
 #### Formatting
-[[Formatting|Formatting-examples]]
+[[Standard Formatting|Formatting-examples]]
+[[Standard Formatting|Trace-examples]]
