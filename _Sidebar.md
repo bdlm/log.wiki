@@ -1,2 +1,2 @@
 #### Examples
-[[Example script|Example-Sciript]]
+[[Example script|Example-sciript]]
