@@ -1,4 +1,4 @@
-The full list of `Formatter` properties that can be set is:
+This is the full list of standard `Formatter` properties:
 ```go
 // DataKey allows users to put all the log entry parameters into a
 // nested dictionary at a given key.
