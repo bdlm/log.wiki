@@ -1,6 +1,5 @@
 [[Home|Home]]<br />
-[[Example script|Example-script]]<br />
-[[Secrets|Secrets]]
+[[Example script|Example-script]]
 
 ### Usage
 * [[Simple usage|Simple-usage]]
@@ -12,6 +11,7 @@
 * [[Testing|Testing]]
 
 #### Advanced usage
+* [[Secrets|Secrets]]
 * [[Hooks|Hooks]]
 * [[Multiple outputs|Multiple-outputs]]
 * [[io.Writer|io.Writer]]
