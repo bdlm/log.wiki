@@ -1,8 +1,8 @@
 [[Home|Home]]<br />
-[[Example script|Example-script]]
+[[Example script|Example-script]]<br />
+[[Secrets|Secrets]]
 
 ### Usage
-* [[Secrets|Secrets]]
 * [[Simple usage|Simple-usage]]
 * [[Customization|Customization]]
 * [[Advanced usage|Advanced-usage]]
