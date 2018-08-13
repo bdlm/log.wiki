@@ -1,5 +1,3 @@
-## Logger as an `io.Writer`
-
 `bdlm/log` can be transformed into an `io.Writer`. That writer is the end of an `io.Pipe` and it is your responsibility to close it.
 
 ```go
