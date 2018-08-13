@@ -1,4 +1,4 @@
-The default formatters also have a `trace` mode that is disabled by default. Rather than acting as an additional log level, it is instead a verbose mode that includes the full backtrace of the call that triggered the log write. Here are the above examples with trace enabled:
+The default formatters also have a verbose `trace` mode that is disabled by default. Rather than acting as an additional log level, it is instead a verbose mode that includes the full backtrace of the call that triggered the log write. Here are the above examples with trace enabled:
 
 #### TextFormat
 
