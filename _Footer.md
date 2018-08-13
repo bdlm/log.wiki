@@ -1,0 +1,1 @@
+Which one will reach the other side of the river: The one who dreams of a raft, or the one that hitchhikes to the next bridge?
