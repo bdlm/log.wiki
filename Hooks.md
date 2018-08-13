@@ -25,4 +25,4 @@ func init() {
 }
 ```
 
-Note: Syslog hook also supports connecting to local system logger (Ex. `/dev/log` or `/var/run/syslog` or `/var/run/log`). For details please see the [syslog hook README](hooks/syslog/README.md).
+Note: Syslog hook also supports connecting to local system logger (Ex. `/dev/log` or `/var/run/syslog` or `/var/run/log`). For details please see the [syslog hook README](https://github.com/bdlm/log/blob/master/hooks/syslog/README.md).
