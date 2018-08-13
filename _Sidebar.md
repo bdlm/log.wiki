@@ -1,5 +1,6 @@
 ### Examples
 * [[Example script|Example-script]]
+* [[Simple usage|Simple-usage]]
 
 #### Formatters
 * [[Standard Formatting|Formatting-examples]]
