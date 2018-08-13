@@ -5,7 +5,6 @@
 ### Usage
 * [[Simple usage|Simple-usage]]
 * [[Customization|Customization]]
-* [[Advanced usage|Advanced-usage]]
 * [[Fields|Fields]]
 * [[Hooks|Hooks]]
 * [[Logging levels|Logging-levels]]
@@ -13,6 +12,7 @@
 * [[Environments|Environments]]
 * [[io.Writer|io.Writer]]
 * [[Testing|Testing]]
+* [[Advanced usage|Advanced-usage]]
 * [[Fatal handlers|Fatal-handlers]]
 
 ### Formatters
