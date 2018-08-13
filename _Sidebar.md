@@ -21,4 +21,5 @@
 [[Standard Formatting|Formatting-examples]]
 * [[Customization|Standard-formatter-properties]]
 * [[Verbose Output|Trace-examples]]
+
 [[Custom formatters|Formatters]]
