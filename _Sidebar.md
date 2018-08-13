@@ -11,7 +11,7 @@
 * [[Environments|Environments]]
 * [[Testing|Testing]]
 
-### Advanced usage
+#### Advanced usage
 * [[Hooks|Hooks]]
 * [[Multiple outputs|Multiple-outputs]]
 * [[io.Writer|io.Writer]]
