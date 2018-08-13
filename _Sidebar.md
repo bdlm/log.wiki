@@ -1,3 +1,5 @@
+[[Home|Home]]
+
 ### Usage
 * [[Example script|Example-script]]
 * [[Secrets|Secrets]]
