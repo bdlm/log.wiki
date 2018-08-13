@@ -45,7 +45,7 @@ JSON formatting is also available with `log.SetFormatter(&log.JSONFormatter{})` 
 {"caller":"main.go:33 main.main.func1","data":{"dead":true,"winner":"walrus"},"host":"myhost","level":"fatal","msg":"That could have gone better...","time":"2018-08-12T20:38:03.999-06:00"}
 ```
 
-The JSON formatter also makes adjustments by default when a `tty` terminal is detected and can be disabled similarly with `log.SetFormatter(&log.JSONFormatter{DisableTTY: true})`:
+Similar to the text formatter, The JSON formatter also makes adjustments by default when a `tty` terminal is detected:
 
 <p align="center">
     <img src="https://github.com/bdlm/log/wiki/assets/images/tty-json.png" width="400px">
