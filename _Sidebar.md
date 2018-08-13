@@ -1,5 +1,6 @@
 ### Examples
 * [[Example script|Example-script]]
+* [[Secrets|Secrets]]
 * [[Simple usage|Simple-usage]]
 * [[Customization|Customization]]
 
