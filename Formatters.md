@@ -17,9 +17,8 @@ type MyJSONFormatter struct {
 log.SetFormatter(new(MyJSONFormatter))
 
 func (f *MyJSONFormatter) Format(entry *Entry) ([]byte, error) {
-    // Note this doesn't include Time, Level and Message which are available on
-    // the Entry. Consult `godoc` on information about those fields or read the
-    // source of the official loggers.
+    // Note: this doesn't include Level, Message, and Time, which are also
+    // available on Entry.
     serialized, err := json.Marshal(entry.Data)
         if err != nil {
             return nil, fmt.Errorf("Failed to marshal fields to JSON, %v", err)
