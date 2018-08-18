@@ -13,3 +13,5 @@ func main() {
     }).Info("A walrus appears")
 }
 ```
+
+Available log method families are `Debug`, `Info`, `Warn` (or `Warning`), `Error`, `Panic` (recoverable), and `Fatal`.
