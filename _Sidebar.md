@@ -15,8 +15,9 @@
 #### Advanced
 [[Secrets|Secrets]]<br>
 [[Hooks|Hooks]]<br>
+* [Separate outputs per log-level](https://github.com/bdlm/log/issues/16#issuecomment-454994622)
+
 [[Multiple outputs|Multiple-outputs]]<br>
-[Separate outputs per log-level](https://github.com/bdlm/log/issues/16#issuecomment-454994622)<br>
 [[io.Writer|io.Writer]]<br>
 [[Fatal handlers|Fatal-handlers]]
 
