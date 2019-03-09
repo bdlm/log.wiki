@@ -13,7 +13,7 @@ time="2018-08-12T20:36:34.579-06:00" level="fatal" msg="That could have gone bet
 For development environments, color-coded output formated for humans is automatically enabled when a `tty` terminal is detected:
 
 <p align="center">
-    <img src="https://github.com/bdlm/log/wiki/assets/images/tty.png" width="750px">
+    <img src="https://github.com/bdlm/log/wiki/assets/images/tty.png" width="75%">
 </p>
 
 This can be disabled with by setting the `DisableTTY` property to true:
@@ -48,7 +48,7 @@ JSON formatting is also available with `log.SetFormatter(&log.JSONFormatter{})` 
 Similar to the text formatter, The JSON formatter also makes adjustments by default when a `tty` terminal is detected:
 
 <p align="center">
-    <img src="https://github.com/bdlm/log/wiki/assets/images/tty-json.png" width="400px">
+    <img src="https://github.com/bdlm/log/wiki/assets/images/tty-json.png" width="75%">
 </p>
 
 This can be disabled with by setting the `DisableTTY` property to true:
