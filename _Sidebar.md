@@ -21,8 +21,8 @@
 * [Separate outputs per log-level](https://github.com/bdlm/log/issues/16#issuecomment-454994622)
 
 ### Formatters
-[[Standard Formatting|Formatting-examples]]
-* [[Customization|Standard-formatter-properties]]
-* [[Verbose Output|Trace-examples]]
-
-[[Custom formatters|Formatters]]
+[[Standard Formatting|Formatting-examples]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;* [[Customization|Standard-formatter-properties]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;* [[Verbose Output|Trace-examples]]<br>
+[[Custom formatters|Formatters]]<br>
+[[TTY Color Customization|Color-Customization]]<br>
