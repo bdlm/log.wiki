@@ -1,9 +1,9 @@
 
-<p align="center">
-    <img src="https://github.com/bdlm/log/wiki/assets/images/tty.png">
-</p>
-
 `bdlm/log` is fully api-compatible with the stdlib logger, so you can safely replace your `log` imports everywhere or progressively using a [strangler pattern](https://docs.microsoft.com/en-us/azure/architecture/patterns/strangler) with `"github.com/bdlm/log"` and add the full logging flexibility to your service without impacting existing code.
+
+<p align="center">
+    <img src="https://github.com/bdlm/log/wiki/assets/images/tty.png" width="75%">
+</p>
 
 ## Rotation
 
