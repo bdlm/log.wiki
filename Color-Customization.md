@@ -1,5 +1,5 @@
 
-Release `v0.1.16` adds all the color fields to the JSON formatter and allows custom colors to be defined using [ANSI color escape sequences](http://ascii-table.com/ansi-escape-sequences.php). Color variables are exported and can be found in [`formatter.go`](https://github.com/bdlm/log/blob/master/formatter.go#L123-L152).
+Release `v0.1.16` adds all the color fields to the JSON formatter and allows custom colors to be defined using [ANSI color escape sequences](http://ascii-table.com/ansi-escape-sequences.php). Color variables are exported at the package level and can be found in [`formatter.go`](https://github.com/bdlm/log/blob/master/formatter.go#L123-L152).
 
 <p align="center">
     <img src="https://github.com/bdlm/log/wiki/assets/images/tty-json.png" width="75%">
