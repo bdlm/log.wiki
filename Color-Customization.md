@@ -1,6 +1,6 @@
 
 <p align="center">
-    <img src="https://github.com/bdlm/log/wiki/assets/images/tty-json.png" style="width: 50%;">
+    <img src="https://github.com/bdlm/log/wiki/assets/images/tty-json.png" width="75%">
 </p>
 
 Release `v0.1.16` adds remaining color fields to the JSON formatter and allows custom colors to be defined using [ANSI color escape sequences](http://ascii-table.com/ansi-escape-sequences.php). Color variables are exported and can be found in https://github.com/bdlm/log/blob/master/formatter.go#L123-L152.
