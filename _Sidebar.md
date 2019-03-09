@@ -14,10 +14,11 @@
 
 #### Advanced
 [[Secrets|Secrets]]<br>
-[[Hooks|Hooks]]<br>
 [[Multiple outputs|Multiple-outputs]]<br>
 [[io.Writer|io.Writer]]<br>
-[[Fatal handlers|Fatal-handlers]]
+[[Fatal handlers|Fatal-handlers]]<br>
+[[Hooks|Hooks]]<br>
+* [Separate outputs per log-level](https://github.com/bdlm/log/issues/16#issuecomment-454994622)
 
 ### Formatters
 [[Standard Formatting|Formatting-examples]]

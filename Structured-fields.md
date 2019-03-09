@@ -8,7 +8,7 @@ log.WithFields(log.Fields{
 }).Fatal("Failed to send event")
 ```
 
-We've found this API forces you to think about logging in a way that produces much more useful logging messages. We've been in countless situations where just a single added field to a log statement that was already there would've saved us hours. The `WithFields` call is optional.
+This API forces you to think about logging in a way that produces much more useful logging messages. We've been in countless situations where just a single added field to a log statement that was already there would've saved us hours. The `WithFields` call is optional.
 
 In general, with `bdlm/log` using any of the `printf`-family functions should be seen as a hint you should add a field, however, you can still use the `printf`-family functions with `bdlm/log`.
 

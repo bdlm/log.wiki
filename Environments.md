@@ -8,12 +8,12 @@ import (
 )
 
 init() {
-    // do something here to set environment depending on an environment variable
+    // Do something here to set environment depending on an environment variable
     // or command-line flag
     if Environment == "production" {
         log.SetFormatter(&log.JSONFormatter{})
     } else {
-        // The TextFormatter is default, you don't actually have to do this.
+        // The TextFormatter is the default, you don't actually have to do this.
         log.SetFormatter(&log.TextFormatter{})
     }
 }
