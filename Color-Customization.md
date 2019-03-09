@@ -6,7 +6,7 @@ Release `v0.1.16` adds all the color fields to the JSON formatter and allows cus
 </p>
 
 To define your own colors, simply set them in your script:
-```golang
+```go
 // DEFAULTColor is the default TTY 'level' color. This color is used for INFO
 // level log messages
 log.DEFAULTColor = "\033[38;5;46m"
