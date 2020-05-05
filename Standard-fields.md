@@ -1,6 +1,7 @@
 In addition to data logged using `WithField` or `WithFields`, some fields are automatically added to all logging events:
 
 1. `caller` - The filename and line number where the event occurred.
+1. `error` - The error value passed via `WithError(error)`, if any.
 1. `host` - The value of the `HOSTNAME` environment variable, if any.
 1. `level` - The logging level of the event. E.g. `info`.
 1. `msg` - The log message passed to `Info`, `Warn`, `Error`, `Fatal`, or `Panic`.
